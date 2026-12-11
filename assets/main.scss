@@ -1,0 +1,34 @@
+---
+# minima 기본 스타일 위에 덮어쓰기
+---
+
+@import "minima";
+
+// 글 목록 위의 프로젝트 선택 바
+.project-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-bottom: $spacing-unit;
+  padding-bottom: $spacing-unit * 0.5;
+  border-bottom: 1px solid $grey-color-light;
+  font-size: $base-font-size; // 네비게이션 바의 About과 같은 크기
+}
+
+.project-link {
+  color: $grey-color;
+
+  &:visited {
+    color: $grey-color;
+  }
+
+  &:hover {
+    color: $text-color;
+    text-decoration: none;
+  }
+
+  &.active {
+    color: $text-color;
+    font-weight: 600;
+  }
+}
